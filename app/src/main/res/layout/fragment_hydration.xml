@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+    <LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="0dp">
+
+        <!-- Hydration Tracker Section -->
+        <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#F0F4FF">
+
+        <!-- Header -->
+            <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ico_droplets"
+                android:contentDescription="Hydration Icon" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Hydration Tracker"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginStart="8dp"
+                android:textColor="#1E3A8A" />
+
+            </LinearLayout>
+
+        <!-- Slogan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stay hydrated, stay healthy"
+            android:textSize="14sp"
+            android:textColor="#64748B"
+            android:layout_marginTop="4dp" />
+
+        <!-- Circular Progress Bar -->
+        <com.mikhaellopez.circularprogressbar.CircularProgressBar
+            android:id="@+id/progressCircle"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp"
+            app:cpb_progress="0"
+            app:cpb_progress_max="8"
+            app:cpb_background_progressbar_color="#E0E7FF"
+            app:cpb_progressbar_color="#3B82F6"
+            app:cpb_background_progressbar_width="5dp"
+            app:cpb_progressbar_width="10dp" />
+
+        <!-- Glasses Count -->
+        <TextView
+            android:id="@+id/glassesText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 glasses"
+            android:textSize="18sp"
+            android:textColor="#1E3A8A"
+            android:layout_gravity="center"
+            android:layout_marginTop="-60dp" />
+
+        <!-- Progress Toward Goal -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:id="@+id/progressText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0/8"
+                android:textSize="16sp"
+                android:textColor="#DC2626"
+                android:layout_marginEnd="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0% of daily goal"
+                android:textSize="14sp"
+                android:textColor="#64748B" />
+
+            <ImageButton
+                android:id="@+id/addGoalButton"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ico_plus"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Add Goal"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+        <!-- Add Glasses Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/oneGlassButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="1 Glass"
+                android:textColor="?attr/colorOnPrimary"
+                android:backgroundTint="?attr/colorPrimary"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/twoGlassesButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="3 Glasses"
+                android:textColor="?attr/colorOnPrimary"
+                android:backgroundTint="?attr/colorPrimary"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/threeGlassesButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="5 Glasses"
+                android:textColor="?attr/colorOnPrimary"
+                android:backgroundTint="?attr/colorPrimary"
+                android:layout_weight="1" />
+
+
+
+        </LinearLayout>
+
+            <Button
+                android:id="@+id/resetButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reset"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/threeGlassesButton" />
+
+    </LinearLayout>
+
+        <!-- Hydration Reminders Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#F0F4FF">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFF3E0"
+            android:padding="12dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Enable Notifications"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Allow notifications to receive hydration reminders throughout the day."
+                android:textSize="14sp"
+                android:textColor="#666666"
+                android:paddingTop="4dp" />
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Enable Notifications"
+                android:textColor="?attr/colorOnPrimary"
+                android:backgroundTint="?attr/colorPrimary"
+                android:layout_gravity="center"
+                android:padding="8dp"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Hydration Reminders"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#333333" />
+
+                <Switch
+                    android:id="@+id/reminderSwitch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="end"
+                    android:checked="true" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Active"
+                android:textSize="14sp"
+                android:textColor="#4CAF50"
+                android:paddingStart="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Reminder Interval"
+                android:textSize="14sp"
+                android:textColor="#666666"
+                android:paddingTop="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingTop="8dp">
+
+                <Button
+                    android:id="@+id/interval1hButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="1h"
+                    android:layout_weight="1"
+                    android:backgroundTint="?attr/colorPrimary"
+                    android:textColor="?attr/colorOnPrimary" />
+
+                <Button
+                    android:id="@+id/interval2hButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="2h"
+                    android:layout_weight="1"
+                    android:backgroundTint="#F9A825"
+                    android:textColor="#000000" />
+
+                <Button
+                    android:id="@+id/interval3hButton"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="3h"
+                    android:layout_weight="1"
+                    android:backgroundTint="?attr/colorPrimary"
+                    android:textColor="?attr/colorOnPrimary" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/nextReminder"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Active hours: 8:00 - 20:00\nNext reminder in approximately 120 minutes"
+                android:textSize="12sp"
+                android:textColor="#666666"
+                android:paddingTop="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Hydration Bar Graph Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#F0F4FF">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hydration Over Time"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#000000" />
+
+        <com.github.mikephil.charting.charts.BarChart
+            android:id="@+id/hydrationBarChart"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+
+    <!-- Hydration Tips Section -->
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#F0F4FF">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hydration Tips"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFF3E0"
+            android:padding="12dp"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Aim for 8 glasses (64 oz) of water per day"
+                android:textSize="14sp"
+                android:textColor="#2196F3"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Start your day with a glass of water"
+                android:textSize="14sp"
+                android:textColor="#2196F3"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Keep a water bottle nearby as a visual reminder"
+                android:textSize="14sp"
+                android:textColor="#2196F3"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Drink water before, during, and after exercise"
+                android:textSize="14sp"
+                android:textColor="#2196F3" />
+        </LinearLayout>
+    </LinearLayout>
+
+    </LinearLayout>

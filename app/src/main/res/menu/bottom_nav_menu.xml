@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    >
+
+    <item
+        android:id="@+id/navigation_habits"
+        android:icon="@drawable/ico_target"
+        android:title="@string/title_habits" />
+
+    <item
+        android:id="@+id/navigation_mood"
+        android:icon="@drawable/ico_heart"
+        android:title="@string/title_mood"
+        android:checked="true"/> <!-- Highlight the selected item -->
+
+    <item
+        android:id="@+id/navigation_hydration"
+        android:icon="@drawable/ico_droplets"
+        android:title="@string/title_hydration" />
+
+    <item
+        android:id="@+id/navigation_chart"
+        android:icon="@drawable/ico_chart_no_axes_column"
+        android:title="@string/title_chart" />
+
+    <item
+        android:id="@+id/navigation_settings"
+        android:icon="@drawable/ico_bolt"
+        android:title="@string/title_settings" />
+
+</menu>

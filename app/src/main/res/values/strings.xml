@@ -1,0 +1,47 @@
+<resources>
+
+    <string name="app_name">WellnessMate</string>
+    <string name="title_habits">Habits</string>
+    <string name="title_mood">Mood</string>
+    <string name="title_hydration">Hydration</string>
+    <string name="title_chart">Chart</string>
+    <string name="title_settings">Settings</string>
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+
+    <string name="progress_text">%1$d / %2$d</string>
+    <string name="next_reminder">Next reminder: %d minutes</string>
+    <string name="reminders_disabled">Reminders disabled</string>
+
+    <string name="onboarding_image_desc">Onboarding illustration</string>
+    <string name="onboarding_title_1">Welcome to Wellness Mate</string>
+    <string name="onboarding_description_1">Your journey to a healthier life starts here!</string>
+    <string name="onboarding_title_2">Discover Features</string>
+    <string name="onboarding_description_2">Track your progress and stay motivated!</string>
+    <string name="onboarding_title_3">Get Started</string>
+    <string name="onboarding_description_3">Ready to begin? Let\'s go!</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+
+    <string name="welcome_back">Welcome Back</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login">Login</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="please_fill_fields">Please fill all fields</string>
+    <string name="login_success">Login successful (placeholder)</string>
+
+</resources>
